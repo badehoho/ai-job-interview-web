@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>AI Job Interview · Business analyst</title><link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script></head>
+<body><main>
+<header><span>INTERVIEW ROOM &nbsp; / &nbsp; 04</span><strong id="mode">Checking server…</strong></header>
+<h1>AI Job Interview</h1><p class="lead">Entry-level business analyst</p>
+<ol aria-label="Interview progress"><li>01 &nbsp; Foundations</li><li>02 &nbsp; Application</li><li>03 &nbsp; Feedback</li></ol>
+<section><div id="welcome"><h2>Two questions, one at a time.</h2>
+<p>Type or dictate each answer. You’ll get feedback after both replies and can save the full conversation.</p>
+<p id="scope"></p><button id="start" disabled>Start interview</button></div>
+<div id="stage" hidden><p id="step"></p><h2 tabindex="-1" id="question" aria-live="polite"></h2>
+<form id="form"><label for="answer">Your answer</label>
+<textarea id="answer" aria-describedby="tips question" maxlength="4000" rows="5" autocomplete="off" placeholder="Type here or use your device’s dictation…"></textarea>
+<p id="tips">Windows dictation: Win + H &nbsp;·&nbsp; New line: Enter &nbsp;·&nbsp; Send: Ctrl + Enter</p>
+<button id="send" disabled>Send answer</button></form></div>
+<div id="result" hidden><h2 tabindex="-1" id="finish">Feedback</h2><div id="review"></div></div>
+<p id="status" role="status"></p><p id="error" role="alert"></p></section>
+<details hidden id="history"><summary>Conversation</summary><div id="messages"></div></details>
+<footer><button id="save" hidden>Download transcript</button><button id="reset" hidden>New session</button></footer>
+<small>Save before closing or refreshing. This page does not record audio. Device dictation may use an external service.</small>
+</main></body></html>
